@@ -1,4 +1,4 @@
-# Murphy Data Openness
+# CTX
 
 基于 TypeScript + Vite + CRXJS 的 Chrome 扩展空白项目（Manifest V3）。
 
